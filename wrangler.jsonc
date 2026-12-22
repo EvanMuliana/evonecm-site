@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "evonecm-site",
+  "name": "evonecm",
   "compatibility_date": "2026-12-20",
   "assets": {
     "directory": "./public"
